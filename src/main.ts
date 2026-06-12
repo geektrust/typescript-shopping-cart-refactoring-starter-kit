@@ -4,6 +4,8 @@
  ***********************************************
  */
 
+import { Handle } from "./shoppingCart";
+
 const orders: string[] = [
     'Regular Electronics:100:2 Books:20:1',
     'Member Clothing:50:4',
