@@ -14,13 +14,11 @@ const orders: string[] = [
     'Regular Toys:30:2',
 ];
 
-// Replace with process.argv.slice(2) in actual usage
-const args: string[] = [];
+const args: string[] = process.argv.slice(2);
 
-if (args.length === 0) {
-    console.log('Arguments are required to run the program.');
-    process.exit(0);
-}
+  if (args.length === 0) {
+    throw new Error("No command line arguments passed");
+  }
 
 const input: string = args[0];
 
